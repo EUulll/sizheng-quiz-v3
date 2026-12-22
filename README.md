@@ -182,3 +182,10 @@ python3 scripts/verify_packed_app.py --app <成品路径>   # 对成品做黑盒
 ```
 
 更多细节见 [`sizheng-quiz/README.md`](sizheng-quiz/README.md) 与 [`sizheng-quiz/AGENT.md`](sizheng-quiz/AGENT.md)。
+
+## 许可证
+
+本项目采用 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）授权。
+
+- 你可以自由使用、修改和分发本软件；分发修改版或通过网络向用户提供本软件服务时，须按 AGPL-3.0 的要求公开相应的完整源代码，并保留版权与许可声明。
+- 本软件按「现状」提供，不附带任何明示或暗示的担保。
