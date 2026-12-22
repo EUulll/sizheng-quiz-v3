@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>登录 · 思想道德与法治</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/app.css">
+</head>
+<body class="login-body">
+  <main class="login-wrap">
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="login-mark" aria-hidden="true">思</div>
+      <h1 class="login-title" id="login-title">思想道德与法治</h1>
+      <p class="login-sub">复习题 · 764 题</p>
+
+      <div id="login-notice" class="login-notice" role="status" hidden></div>
+
+      <form id="login-form" novalidate>
+        <label class="sr-only" for="passcode">口令</label>
+        <input
+          id="passcode"
+          name="passcode"
+          class="input login-input"
+          type="password"
+          placeholder="请输入口令"
+          autocomplete="current-password"
+          autocapitalize="off"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button id="login-btn" class="btn btn-primary btn-block btn-lg login-submit" type="submit">进入刷题</button>
+        <p id="login-error" class="login-error" role="alert" aria-live="assertive"></p>
+      </form>
+
+      <p class="login-foot">答错自动收进错题本 · 进度保存在服务端</p>
+    </section>
+  </main>
+  <script src="/assets/login.js" defer></script>
+</body>
+</html>

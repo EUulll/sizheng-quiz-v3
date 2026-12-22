@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>思想道德与法治 · 刷题</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header id="topbar" class="topbar" hidden></header>
+    <main id="view" class="main" tabindex="-1">
+      <div class="state-box">
+        <span class="spinner" aria-hidden="true"></span>
+        <p class="state-text">正在加载题库…</p>
+      </div>
+    </main>
+    <div id="bottombar" class="bottombar" hidden></div>
+  </div>
+
+  <dialog id="jump-dialog" class="dialog dialog-sheet" aria-labelledby="jump-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h2 id="jump-title" class="dialog-title">跳转题目</h2>
+        <button type="button" class="icon-btn" id="jump-close-btn" aria-label="关闭跳转面板">×</button>
+      </div>
+
+      <div class="seg" role="tablist" aria-label="跳转方式">
+        <button type="button" class="seg-btn is-active" id="jump-tab-chapter" role="tab" aria-selected="true" aria-controls="jump-panel-chapter" data-jump-tab="chapter">按章节题号</button>
+        <button type="button" class="seg-btn" id="jump-tab-hash" role="tab" aria-selected="false" aria-controls="jump-panel-hash" data-jump-tab="hash">按哈希</button>
+      </div>
+
+      <form id="jump-panel-chapter" class="jump-panel" role="tabpanel" aria-labelledby="jump-tab-chapter" novalidate>
+        <div class="field">
+          <label class="field-label" for="jump-chapter">章节</label>
+          <select id="jump-chapter" class="input select"></select>
+        </div>
+        <div class="field">
+          <span class="field-label" id="jump-type-label">题型</span>
+          <div class="seg seg-type" role="group" aria-labelledby="jump-type-label">
+            <button type="button" class="seg-btn is-active" id="jump-type-single" data-jump-type="single" aria-pressed="true">单选</button>
+            <button type="button" class="seg-btn" id="jump-type-multi" data-jump-type="multi" aria-pressed="false">多选</button>
+          </div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="jump-number">题号</label>
+          <input id="jump-number" class="input" type="number" inputmode="numeric" pattern="[0-9]*" min="1" step="1" placeholder="输入原题号" autocomplete="off">
+          <p id="jump-range-hint" class="field-hint"></p>
+        </div>
+        <p id="jump-error-chapter" class="form-error jump-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-block">跳转</button>
+      </form>
+
+      <form id="jump-panel-hash" class="jump-panel" role="tabpanel" aria-labelledby="jump-tab-hash" novalidate hidden>
+        <div class="field">
+          <label class="field-label" for="jump-hash">题目哈希</label>
+          <input id="jump-hash" class="input input-mono" type="text" placeholder="16 位哈希或唯一前缀" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="32">
+          <p class="field-hint">不区分大小写；可粘贴完整哈希或能唯一匹配的前缀</p>
+        </div>
+        <p id="jump-error-hash" class="form-error jump-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-block">跳转</button>
+      </form>
+
+      <details class="jump-overview" id="jump-overview">
+        <summary class="jump-overview-summary">
+          <span>进度概览</span>
+          <span class="jump-overview-meta" id="jump-overview-meta">已答 0/764</span>
+        </summary>
+        <ul class="overview-list" id="jump-overview-list"></ul>
+      </details>
+    </div>
+  </dialog>
+
+  <dialog id="confirm-dialog" class="dialog dialog-modal" aria-labelledby="confirm-title" aria-describedby="confirm-desc">
+    <div class="dialog-inner">
+      <h2 id="confirm-title" class="dialog-title">退出登录？</h2>
+      <p id="confirm-desc" class="dialog-text">退出后需要重新输入口令才能继续刷题，作答进度与错题本仍保存在服务端。</p>
+      <p id="confirm-error" class="form-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" id="confirm-cancel-btn">取消</button>
+        <button type="button" class="btn btn-danger" id="confirm-ok-btn">退出登录</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="live" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript>
+    <div class="state-box">需要启用 JavaScript 才能使用刷题功能。</div>
+  </noscript>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

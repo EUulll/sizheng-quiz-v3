@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+stage/
+*.tmp
+*.log
+# 用户运行数据不入库（默认在 ~/.local/share/sizheng-quiz/）
+quiz.db
+quiz.db-wal
+quiz.db-shm

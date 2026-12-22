@@ -1,0 +1,762 @@
+{
+  "schema": 1,
+  "bank_version": "b26f668dfad89ae6ecb813942ab3d1a521fb407b59af5585fa3dcd8afa694380",
+  "built_at": "2026-12-21T06:45:02Z",
+  "input_path": "docs/source/sizheng_review.txt",
+  "output_path": "app/data/questions.json",
+  "input_sha256": "5ab1fb44ba8a8064ab95881b247013436c5ffe788a69a6e969c02e923b445564",
+  "output_sha256": "69ceba1dfaa0e0215d6518c8cf9914203f75a7f7e52828ead3dcb0f90bb78d85",
+  "counts": {
+    "total": 764,
+    "single": 445,
+    "multi": 319,
+    "chapters": 7,
+    "sections": 14
+  },
+  "chapters": [
+    {
+      "code": "intro",
+      "title": "绪论",
+      "order": 0,
+      "count": 40,
+      "single": 25,
+      "multi": 15,
+      "expected_count": 40,
+      "expected_single": 25,
+      "expected_multi": 15
+    },
+    {
+      "code": "ch1",
+      "title": "第一章 领悟人生真谛 把握人生方向",
+      "order": 1,
+      "count": 80,
+      "single": 40,
+      "multi": 40,
+      "expected_count": 80,
+      "expected_single": 40,
+      "expected_multi": 40
+    },
+    {
+      "code": "ch2",
+      "title": "第二章 追求远大理想 坚定崇高信念",
+      "order": 2,
+      "count": 100,
+      "single": 60,
+      "multi": 40,
+      "expected_count": 100,
+      "expected_single": 60,
+      "expected_multi": 40
+    },
+    {
+      "code": "ch3",
+      "title": "第三章 继承优良传统 弘扬中国精神",
+      "order": 3,
+      "count": 100,
+      "single": 60,
+      "multi": 40,
+      "expected_count": 100,
+      "expected_single": 60,
+      "expected_multi": 40
+    },
+    {
+      "code": "ch4",
+      "title": "第四章 明确价值要求 践行价值准则",
+      "order": 4,
+      "count": 94,
+      "single": 60,
+      "multi": 34,
+      "expected_count": 94,
+      "expected_single": 60,
+      "expected_multi": 34
+    },
+    {
+      "code": "ch5",
+      "title": "第五章 遵守道德规范 锤炼道德品格",
+      "order": 5,
+      "count": 170,
+      "single": 100,
+      "multi": 70,
+      "expected_count": 170,
+      "expected_single": 100,
+      "expected_multi": 70
+    },
+    {
+      "code": "ch6",
+      "title": "第六章 学习法治思想 提升法治素养",
+      "order": 6,
+      "count": 180,
+      "single": 100,
+      "multi": 80,
+      "expected_count": 180,
+      "expected_single": 100,
+      "expected_multi": 80
+    }
+  ],
+  "sections": [
+    {
+      "chapter_code": "intro",
+      "chapter_title": "绪论",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 25,
+      "expected_count": 25,
+      "number_min": 1,
+      "number_max": 25,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "intro",
+      "chapter_title": "绪论",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 15,
+      "expected_count": 15,
+      "number_min": 1,
+      "number_max": 15,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch1",
+      "chapter_title": "第一章 领悟人生真谛 把握人生方向",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 40,
+      "expected_count": 40,
+      "number_min": 1,
+      "number_max": 40,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch1",
+      "chapter_title": "第一章 领悟人生真谛 把握人生方向",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 40,
+      "expected_count": 40,
+      "number_min": 1,
+      "number_max": 40,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch2",
+      "chapter_title": "第二章 追求远大理想 坚定崇高信念",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 60,
+      "expected_count": 60,
+      "number_min": 1,
+      "number_max": 60,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch2",
+      "chapter_title": "第二章 追求远大理想 坚定崇高信念",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 40,
+      "expected_count": 40,
+      "number_min": 1,
+      "number_max": 40,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch3",
+      "chapter_title": "第三章 继承优良传统 弘扬中国精神",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 60,
+      "expected_count": 60,
+      "number_min": 1,
+      "number_max": 60,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch3",
+      "chapter_title": "第三章 继承优良传统 弘扬中国精神",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 40,
+      "expected_count": 40,
+      "number_min": 1,
+      "number_max": 40,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch4",
+      "chapter_title": "第四章 明确价值要求 践行价值准则",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 60,
+      "expected_count": 60,
+      "number_min": 1,
+      "number_max": 60,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch4",
+      "chapter_title": "第四章 明确价值要求 践行价值准则",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 34,
+      "expected_count": 34,
+      "number_min": 1,
+      "number_max": 34,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch5",
+      "chapter_title": "第五章 遵守道德规范 锤炼道德品格",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 100,
+      "expected_count": 100,
+      "number_min": 1,
+      "number_max": 100,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch5",
+      "chapter_title": "第五章 遵守道德规范 锤炼道德品格",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 70,
+      "expected_count": 70,
+      "number_min": 1,
+      "number_max": 70,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 0,
+      "type": "single",
+      "label": "单选",
+      "count": 100,
+      "expected_count": 100,
+      "number_min": 1,
+      "number_max": 100,
+      "numbers_continuous": true
+    },
+    {
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "type": "multi",
+      "label": "多选",
+      "count": 80,
+      "expected_count": 80,
+      "number_min": 1,
+      "number_max": 80,
+      "numbers_continuous": true
+    }
+  ],
+  "five_option_questions": [
+    {
+      "id": "f3dd0c799dee1055",
+      "chapter_code": "ch5",
+      "chapter_title": "第五章 遵守道德规范 锤炼道德品格",
+      "section_order": 1,
+      "number": 29,
+      "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/29",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "9a1e3e8afb0835ec",
+      "chapter_code": "ch5",
+      "chapter_title": "第五章 遵守道德规范 锤炼道德品格",
+      "section_order": 1,
+      "number": 60,
+      "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/60",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "33342f0bdb4d6466",
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "number": 16,
+      "source_ref": "第六章 学习法治思想 提升法治素养/多选/16",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "6090fb275fb128a0",
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "number": 19,
+      "source_ref": "第六章 学习法治思想 提升法治素养/多选/19",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "93f09a02434295ff",
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "number": 24,
+      "source_ref": "第六章 学习法治思想 提升法治素养/多选/24",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "3ba5a01e275c06b5",
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "number": 36,
+      "source_ref": "第六章 学习法治思想 提升法治素养/多选/36",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "45a20c8c54c6e1c5",
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "number": 43,
+      "source_ref": "第六章 学习法治思想 提升法治素养/多选/43",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": "1d2ad47bb86aa43d",
+      "chapter_code": "ch6",
+      "chapter_title": "第六章 学习法治思想 提升法治素养",
+      "section_order": 1,
+      "number": 74,
+      "source_ref": "第六章 学习法治思想 提升法治素养/多选/74",
+      "option_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    }
+  ],
+  "duplicate_candidates": [],
+  "unclassified_lines": [],
+  "anomalies": {
+    "nonstandard_option_markers_count": 43,
+    "nonstandard_option_markers": [
+      {
+        "source_ref": "绪论/单选/14",
+        "kind": "no_space_after_key",
+        "line": "D“软骨病”"
+      },
+      {
+        "source_ref": "第一章 领悟人生真谛 把握人生方向/单选/19",
+        "kind": "no_space_after_key",
+        "line": "A“服务人民、奉献社会”"
+      },
+      {
+        "source_ref": "第一章 领悟人生真谛 把握人生方向/单选/19",
+        "kind": "no_space_after_key",
+        "line": "B“主观为自己，客观为他人”"
+      },
+      {
+        "source_ref": "第一章 领悟人生真谛 把握人生方向/单选/19",
+        "kind": "no_space_after_key",
+        "line": "C“服务国家、奉献社会”"
+      },
+      {
+        "source_ref": "第一章 领悟人生真谛 把握人生方向/单选/19",
+        "kind": "no_space_after_key",
+        "line": "D“主观为他人，客观为自己”"
+      },
+      {
+        "source_ref": "第二章 追求远大理想 坚定崇高信念/多选/38",
+        "kind": "no_space_after_key",
+        "line": "A《离骚》：路漫漫其修远兮,吾将上下而求索"
+      },
+      {
+        "source_ref": "第三章 继承优良传统 弘扬中国精神/多选/9",
+        "kind": "no_space_after_key",
+        "line": "B“遥望中原怀故土，静观落叶总归根”这样爱国情感"
+      },
+      {
+        "source_ref": "第三章 继承优良传统 弘扬中国精神/多选/9",
+        "kind": "no_space_after_key",
+        "line": "C“乐以天下，忧以天下”的忧国忧民情怀"
+      },
+      {
+        "source_ref": "第四章 明确价值要求 践行价值准则/多选/3",
+        "kind": "dot_separator",
+        "line": "C.党和国家长治久安"
+      },
+      {
+        "source_ref": "第四章 明确价值要求 践行价值准则/多选/34",
+        "kind": "dot_separator",
+        "line": "A.学会劳动、学会勤俭"
+      },
+      {
+        "source_ref": "第四章 明确价值要求 践行价值准则/多选/34",
+        "kind": "dot_separator",
+        "line": "B.学会感恩、学会助人"
+      },
+      {
+        "source_ref": "第四章 明确价值要求 践行价值准则/多选/34",
+        "kind": "dot_separator",
+        "line": "C.学会谦让、学会宽容"
+      },
+      {
+        "source_ref": "第四章 明确价值要求 践行价值准则/多选/34",
+        "kind": "dot_separator",
+        "line": "D.学会自省、学会自律"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/单选/3",
+        "kind": "no_space_after_key",
+        "line": "A“天意神启论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/单选/3",
+        "kind": "no_space_after_key",
+        "line": "B“先天人性论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/单选/3",
+        "kind": "no_space_after_key",
+        "line": "C“情感欲望论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/单选/3",
+        "kind": "no_space_after_key",
+        "line": "D“动物本能论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/2",
+        "kind": "no_space_after_key",
+        "line": "A“天意神启论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/2",
+        "kind": "no_space_after_key",
+        "line": "B“先天人性论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/2",
+        "kind": "no_space_after_key",
+        "line": "C“情感欲望论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/2",
+        "kind": "no_space_after_key",
+        "line": "D“动物本能论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/9",
+        "kind": "no_space_after_key",
+        "line": "A“道德感召论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/9",
+        "kind": "no_space_after_key",
+        "line": "B“道德万能论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/9",
+        "kind": "no_space_after_key",
+        "line": "C“道德无用论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/9",
+        "kind": "no_space_after_key",
+        "line": "D“道德教化论”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/16",
+        "kind": "no_space_after_key",
+        "line": "A“己欲立而立人，己欲达而达人”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/16",
+        "kind": "no_space_after_key",
+        "line": "B“亲亲而仁民，仁民而爱物”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/16",
+        "kind": "no_space_after_key",
+        "line": "C“国而忘家，公而忘私”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/16",
+        "kind": "no_space_after_key",
+        "line": "D“先天下之忧而忧，后天下之乐而乐”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/17",
+        "kind": "no_space_after_key",
+        "line": "A“己欲立而立人，己欲达而达人”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/17",
+        "kind": "no_space_after_key",
+        "line": "B“亲亲而仁民，仁民而爱物”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/17",
+        "kind": "no_space_after_key",
+        "line": "C“国而忘家，公而忘私”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/17",
+        "kind": "no_space_after_key",
+        "line": "D“以公灭私，民其允怀”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/18",
+        "kind": "no_space_after_key",
+        "line": "A“重利轻义”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/18",
+        "kind": "no_space_after_key",
+        "line": "B“见利忘义”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/18",
+        "kind": "no_space_after_key",
+        "line": "C“见义勇为”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/18",
+        "kind": "no_space_after_key",
+        "line": "D“见利思义”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/19",
+        "kind": "no_space_after_key",
+        "line": "A“富贵不能淫，贫贱不能移，威武不能屈”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/19",
+        "kind": "no_space_after_key",
+        "line": "B“先天下之忧而忧，后天下之乐而乐”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/19",
+        "kind": "no_space_after_key",
+        "line": "C“己欲立而立人，己欲达而达人”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/19",
+        "kind": "no_space_after_key",
+        "line": "D“亲亲而仁民，仁民而爱物”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/20",
+        "kind": "no_space_after_key",
+        "line": "A《尚书》中的“五教”思想，即“父义”“母慈”“兄友”“弟恭”“子孝”"
+      },
+      {
+        "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/21",
+        "kind": "no_space_after_key",
+        "line": "A《礼记》中明确提出，“修身”是“齐家、治国、平天下”的前提和基础"
+      }
+    ],
+    "same_stem_groups_count": 3,
+    "same_stem_groups": [
+      {
+        "type": "multi",
+        "stem": "以下选项中，属于社会公德内容的有（   ）。",
+        "items": [
+          {
+            "id": "7e789c36ad805854",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/37",
+            "option_count": 4,
+            "answer_keys": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          {
+            "id": "b4300502b2639c60",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/38",
+            "option_count": 4,
+            "answer_keys": [
+              "A",
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "multi",
+        "stem": "下列选项中，属于职业道德内容的有（   ）。",
+        "items": [
+          {
+            "id": "5b132a832305f2a9",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/41",
+            "option_count": 4,
+            "answer_keys": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          {
+            "id": "a3b3fffbd79b314a",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/42",
+            "option_count": 4,
+            "answer_keys": [
+              "A",
+              "C",
+              "D"
+            ]
+          },
+          {
+            "id": "f6ec3b8ac15c33d3",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/43",
+            "option_count": 4,
+            "answer_keys": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "multi",
+        "stem": "下列选项中，属于家庭美德内容的有（   ）。",
+        "items": [
+          {
+            "id": "d3b31465ac1766e3",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/50",
+            "option_count": 4,
+            "answer_keys": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "id": "b7f95ac555d7698e",
+            "source_ref": "第五章 遵守道德规范 锤炼道德品格/多选/51",
+            "option_count": 4,
+            "answer_keys": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "preprocessing": {
+    "form_feeds_removed": 111,
+    "page_number_lines_removed": 111,
+    "toc_lines_skipped": 44
+  }
+}

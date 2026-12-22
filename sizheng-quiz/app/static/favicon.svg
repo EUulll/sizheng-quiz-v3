@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#2457C5"/>
+  <path d="M16 19h32v8H16zM16 29h32v8H16zM16 39h32v8H16z" fill="#EEF3FF" opacity=".28"/>
+  <text x="32" y="44" text-anchor="middle" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">思</text>
+</svg>
